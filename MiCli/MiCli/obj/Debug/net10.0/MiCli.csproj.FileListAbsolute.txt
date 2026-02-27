@@ -1,0 +1,14 @@
+/workspaces/codespaces-blank/MiCli/MiCli/bin/Debug/net10.0/MiCli
+/workspaces/codespaces-blank/MiCli/MiCli/bin/Debug/net10.0/MiCli.deps.json
+/workspaces/codespaces-blank/MiCli/MiCli/bin/Debug/net10.0/MiCli.runtimeconfig.json
+/workspaces/codespaces-blank/MiCli/MiCli/bin/Debug/net10.0/MiCli.dll
+/workspaces/codespaces-blank/MiCli/MiCli/bin/Debug/net10.0/MiCli.pdb
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.AssemblyInfoInputs.cache
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.AssemblyInfo.cs
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.csproj.CoreCompileInputs.cache
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.dll
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/refint/MiCli.dll
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.pdb
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/MiCli.genruntimeconfig.cache
+/workspaces/codespaces-blank/MiCli/MiCli/obj/Debug/net10.0/ref/MiCli.dll
